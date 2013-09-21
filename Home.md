@@ -1,1 +1,2 @@
-Welcome to the pluggable_js wiki!
+# Update from v0.0.4 to v0.0.5
+If you use only functions, like `"#{controller.classify}.#{action}()"`, you may destroy pluggable folder. They will be triggered without additional request via `javascript_include_tag`. But you may still use generator for big pieces of code (see installation and usage in readme).
