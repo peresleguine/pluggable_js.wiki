@@ -1,0 +1,1 @@
+Just rename old construction `window.Post` to new `window.posts` (see [usage](https://github.com/peresleguine/pluggable_js#usage)).
