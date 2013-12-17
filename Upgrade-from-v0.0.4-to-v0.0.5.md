@@ -1,0 +1,1 @@
+If you use only functions, like `"#{controller.classify}.#{action}()"`, you may destroy pluggable folder and remove unnecessary config. Now they will be triggered without additional request. But you may still use generator for big pieces of code (see [installation and usage](https://github.com/peresleguine/pluggable_js/blob/master/README.md)).
