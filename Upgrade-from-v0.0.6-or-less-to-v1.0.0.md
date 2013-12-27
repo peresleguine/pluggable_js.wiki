@@ -1,0 +1,1 @@
+Rename functions in controller related js files, e.g.: `Post.index = () ->` to `posts.index = () ->`.
