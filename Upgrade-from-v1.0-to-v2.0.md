@@ -1,0 +1,2 @@
+Rename functions in controller related js files, e.g.: `posts.index = () ->` to `window['posts#index'] = (data) ->`. And remove `window.posts = {}`.
+This was made because of namespace issues in different browsers.
