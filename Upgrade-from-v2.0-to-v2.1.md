@@ -1,0 +1,1 @@
+Just move `<%= javascript_pluggable_tag %>` helper to the line above the closing `</body>` tag.
